@@ -1,0 +1,12 @@
+{
+  "name": "三国：仁义天下",
+  "version": "12.8.0",
+  "platform": "taptap-web",
+  "entry": "index.html",
+  "orientation": "portrait",
+  "viewport": "720x1660",
+  "fullscreen": true,
+  "touch": true,
+  "offline": true,
+  "description": "三国题材 Canvas 生存战斗小游戏。"
+}
